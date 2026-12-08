@@ -1,6 +1,6 @@
-# Sample GitOps for OpenChoreo
+# Sample GitOps for OpenRiti
 
-This repository demonstrates how to use [OpenChoreo](https://openchoreo.dev/) in a GitOps-driven workflow. It includes workflow definitions, platform resources, and CD tool configurations to build and deploy sample components using OpenChoreo's CI/CD capabilities.
+This repository demonstrates how to use [OpenRiti](https://openriti.dev/) (formerly OpenChoreo) in a GitOps-driven workflow. It includes workflow definitions, platform resources, and CD tool configurations to build and deploy sample components using OpenChoreo's CI/CD capabilities.
 
 ## Table of Contents
 
